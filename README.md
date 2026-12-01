@@ -1,4 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/boost-x-daily-20261129-2300) [![Node.js](https://img.shields.io/badge/Node-22-green)](https://nodejs.org) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/jekojek/boost-x-daily-20261129-2300/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/jekojek/boost-x-daily-20261129-2300/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
 
 Entry for the make.fun bounty: https://make.fun/bounty/boost-x-daily-20261129-2300 — referred via https://make.fun/r/xesesfrd
 

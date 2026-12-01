@@ -15,5 +15,11 @@ if (!parsed || !Array.isArray(parsed.posts) || parsed.posts.length === 0 || pars
   console.error('POSTS.json must name 1 to 4 posts');
   process.exit(1);
 }
+for (const url of parsed.posts) {
+  if (typeof url !== 'string' || !/^https:\/\/(www\.|mobile\.)?(x\.com|twitter\.com)\/[^/]+\/status\/\d+$/.test(url)) {
+    console.error('POSTS.json holds an address that is not an X post:', url);
+    process.exit(1);
+  }
+}
 mkdirSync(outDir, { recursive: true });
 copyFileSync(src, join(outDir, 'POSTS.json'));
